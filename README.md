@@ -1,4 +1,4 @@
-# Maritime multi-agent Control System
+# Agentic Maritime Control System
 
 A control tower for maritime logistics. Governed AI agents watch live sea state, ship positions and port congestion; score risk; plan and compare routes on a digital twin of ports and shipping lanes; estimate fuel, cost and delay; and hold anything they are unsure about for a human to approve. Every agent action is checked, traced and audit-logged.
 
